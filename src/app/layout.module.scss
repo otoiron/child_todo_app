@@ -1,0 +1,15 @@
+.header {
+  background-color: var(--color-background-gray);
+}
+
+.headerInner {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerHeading {
+  padding: 12px 0;
+}
